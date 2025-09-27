@@ -1,0 +1,32 @@
+.container{
+    display:flex;
+    border: 2px solid gainsboro;
+    padding: 12px;
+    border-radius: 12px;
+    align-items: center;
+    gap: 12px;
+    max-width: 500px;
+}
+
+.container img {
+    border-radius: 50%;
+}
+
+.container span{
+    font-weight: 600;;
+}
+
+.container p{
+    font-size: smaller;
+    max-width: 250px;
+    padding-left: 50px;
+    padding-right: 0px;
+}
+
+.called{
+    text-decoration: line-through;
+}
+
+.called img{
+    opacity: .5;
+}
